@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Yoseph Gebre
+# 👋 Hi, I’m Johnny Gebre
 
 ## Software Developer | Backend Foundations & Streaming-Oriented Client Applications
 
